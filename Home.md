@@ -11,4 +11,7 @@ The standalone Application of CubeMX does not generate the linker script automat
 
 In run configuration, debugger settings, set reset mode to "Software system reset" (show generator options)
 
+BionX CAN messages overview:
+https://www.weiszhar.com/Home/Bionx.html
+
 
