@@ -9,5 +9,5 @@ The schematic can be found in the [KiCAD-Folder](https://github.com/stancecoke/B
 
 **How to activate permanent regen (like negative levels in the original console):**  
 Switch to the assistlevel "0", touch the brake lever, the brake symbol in the KT-Display is shown permanantly, switch to the wanted regen level.  
-To disable permanent regen, do the same, go to assistlevel zero and touch the brake lever.
+To disable permanent regen, do the same, go to assistlevel zero and touch the brake lever. The brake symbol disappears.
 
