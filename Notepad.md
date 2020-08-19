@@ -1,5 +1,3 @@
-Notepad for things I don#t want to forget
-
 notepad for troubleshooting
 
 bugfix for Clone processors:
