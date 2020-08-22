@@ -21,4 +21,5 @@ hex 01 AA 00 A5 to remove the write protection
 then  
 hex 01 xx hb lb, where xx is the register address, you want to write to, hb the hi-byte and lb the lo-byte of the value you want to set.
 
+For the different available BionX-Register addresses, see the file [CAN-registers.h](https://github.com/stancecoke/BionX_Minimal_Translator/blob/master/Inc/CAN-Registers.h)
 			
