@@ -1,6 +1,6 @@
 to activate the debug mode, set _#define DISPLAY_TYPE DISPLAY_TYPE_DEBUG_ in the config.h  
 
-Connect GND, Tx and Rx of a USB-UART converter or a HC05-Bluetooth-module to the display connector and short red to blue to switch on the BMT.  
+Connect GND, Tx and Rx of an USB-UART converter or a HC05-Bluetooth-module to the display connector and short red to blue to switch on the BMT.  
 I recommend HTERM at 115200 Baud and newline @ CR-LF to watch and log the debug information on a windows laptop. For mobile use with bluetooth, I recommend Blueterm on Android.  
 
 At startup the BMT sends the raw CAN-Messages received from the motor.  
