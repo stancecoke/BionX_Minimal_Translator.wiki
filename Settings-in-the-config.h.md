@@ -14,10 +14,10 @@ EXT_TORQUE_MAX: ADC-Value for torque signal with nmaximum pressure on the pedal 
 
 PAS_TIMEOUT: time after that motor stops with pedals at standstill, only relevant for external BB-Sensor  
 
-predefined Display Types:
-#define DISPLAY_TYPE_KUNTENG (1<<1)	// For use with Kunteng LCD Displays
-#define DISPLAY_TYPE_DEBUG (1<<0)       // For ASCII-Output in Debug mode);
+predefined Display Types:  
+#define DISPLAY_TYPE_KUNTENG (1<<1)	// For use with Kunteng LCD Displays  
+#define DISPLAY_TYPE_DEBUG (1<<0)       // For ASCII-Output in Debug mode)  
 
 
-Select display
-#define DISPLAY_TYPE DISPLAY_TYPE_DEBUG // set the display, you want to use here.
+Select display:  
+#define DISPLAY_TYPE DISPLAY_TYPE_DEBUG // set the display, you want to use here.  
