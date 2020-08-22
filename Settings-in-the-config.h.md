@@ -9,8 +9,9 @@ FILTER: average from 2^x samples of the strain gauge value
 THROTTLE_MIN: ADC-Value for throttle signal at closed throttle (keep a little higher than measured)
 THROTTLE_MAX: ADC-Value for throttle signal at full throttle (keep a little lower than measured)
 
-EXT_TORQUE_MIN: ADC-Value for torque signal with no pressure on the pedal (keep a little higher than measured), only relevant for external BB-Sensor  
-EXT_TORQUE_MAX: ADC-Value for torque signal with nmaximum pressure on the pedal (keep a little lower than measured), only relevant for external BB-Sensor  
+EXT_TORQUE_MIN: ADC-Value for torque signal with no pressure on the pedal (keep a little higher than measured), only relevant for external BB-Sensor 
+ 
+EXT_TORQUE_MAX: ADC-Value for torque signal with nmaximum pressure on the pedal (keep a little lower than measured), only relevant for external BB-Sensor    
 
 PAS_TIMEOUT: time after that motor stops with pedals at standstill, only relevant for external BB-Sensor  
 
