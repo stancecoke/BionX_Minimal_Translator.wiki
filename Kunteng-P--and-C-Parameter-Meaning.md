@@ -12,6 +12,6 @@
 
 (Parameter C4) MS_D->Filter=lcd_configuration_variables.ui8_C4+4; Filter setting. Torque is filtered over 2^(C4+4) samples.  
 
-(Parameter C5) Send_CAN_Command(REG_MOTOR_TORQUE_GAUGE_GAIN, (uint16_t)lcd_configuration_variables.ui8_C5*255/10); Gauge Gain setting in ten steps gain = C5*25.5  
+(Parameter C5) Send_CAN_Command(REG_MOTOR_TORQUE_GAUGE_GAIN, (uint16_t)lcd_configuration_variables.ui8_C5*255/10); Gauge Gain setting in ten steps gain = C5 * 25.5  
 
 [Kunteng UART protocol description](https://endless-sphere.com/forums/viewtopic.php?f=2&t=73471&p=1324745&hilit=kunteng+protocol+hacked#p1109048)
