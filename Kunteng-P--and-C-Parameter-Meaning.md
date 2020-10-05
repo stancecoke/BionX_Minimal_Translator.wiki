@@ -10,4 +10,8 @@ MS_D->Throttle_Function=lcd_configuration_variables.ui8_P4; (Parameter P4) Throt
 
 lcd_configuration_variables.ui8_C2; (Parameter C2) Maximum Battery Current in mA 0 = 10000, 1 = 12000, .... ui16_Battery_Current_Max[8]={10000,12000,14000,16000,18000,20000,25000,30000};  
 
+MS_D->Filter=lcd_configuration_variables.ui8_C4+4; (Parameter C4) Filter setting. Torque is filtered over 2^(C4+4) samples.  
+
+Send_CAN_Command(REG_MOTOR_TORQUE_GAUGE_GAIN, (uint16_t)lcd_configuration_variables.ui8_C5*255/10);(Parameter C5) Gauge Gain setting in ten steps gain = C5*25.5  
+
 [Kunteng UART protocol description](https://endless-sphere.com/forums/viewtopic.php?f=2&t=73471&p=1324745&hilit=kunteng+protocol+hacked#p1109048)
