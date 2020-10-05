@@ -18,7 +18,7 @@ predefined Display Types:
 #define DISPLAY_TYPE_KUNTENG (1<<1)	// For use with Kunteng LCD Displays  
 #define DISPLAY_TYPE_DEBUG (1<<0)       // For ASCII-Output in Debug mode)  
 
-#define P_FACTOR 0.001: P-factor for PI-Control of max voltage at regen
+#define P_FACTOR 0.001: P-factor for PI-Control of max voltage at regen  
 #define I_FACTOR 0.0001: I-factor for PI-Control of max voltage at regen 
 
 
