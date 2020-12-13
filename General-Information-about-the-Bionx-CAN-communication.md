@@ -5,12 +5,12 @@ Bionx CAN messages follow a simple format:
 There are two operations: read register (=request the register value from the motor) and write register.
 
 The format of a read request message is: 
-[ID, 0x02 (length), 0x00, <register>], where ID is the ID of the motor (0x20, see CAN-Registers.h)
+[ID, 0x02 (length), 0x00, _register_], where ID is the ID of the motor (0x20, see CAN-Registers.h)
 to which the motor replies with:
-[ID, 0x04 (length), 0x00, <register>, <value high byte>, <value low byte>], where ID is the ID of the Console (0x08)(to which the message is adressed)
+[ID, 0x04 (length), 0x00, _register_, _value high byte_, _value low byte_], where ID is the ID of the Console (0x08)(to which the message is adressed)
 
 to write a register the format is:
-[ID, 0x04 (length), 0x00, <register>, <valuehigh>,<valuelow>]
+[ID, 0x04 (length), 0x00, _register_, _value high byte_, _value low byte_]
 
 The most important register is 0x09 (REG_MOTOR_ASSIST_LEVEL), this sets the motor torque.
 It is a 16 bit signed! integer. Negative values case regenerative breaking. The allowed values range from -64 (max. breaking) to 64 (max torque).
