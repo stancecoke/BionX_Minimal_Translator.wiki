@@ -13,7 +13,7 @@ to write a register the format is:
 `[ID, 0x04 (length), 0x00, <register>, <value high byte>, <value low byte>]`
 
 The most important register is 0x09 (REG_MOTOR_ASSIST_LEVEL), this sets the motor torque.
-It is a 16 bit signed! integer. Negative values case regenerative breaking. The allowed values range from -64 (max. breaking) to 64 (max torque).
+It is a 16 bit **signed** integer. Negative values case regenerative breaking. The allowed values range from -64 (max. breaking) to 64 (max torque).
 In the original system this value gets set every 50ms. (After a certain (short) time without any input on this register, the motor will default to 0, probably as a failsafe.)
 For whatever reason in the orignal system the meassage setting this register gets send twice each time...
 
