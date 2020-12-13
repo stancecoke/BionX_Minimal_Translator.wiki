@@ -1,4 +1,4 @@
-The Baudrate for communitcation is 125kBits.
+The Baudrate for communication is 125kBits.
 
 Bionx CAN messages follow a simple format:
 
@@ -19,3 +19,5 @@ For whatever reason in the orignal system the meassage setting this register get
 
 On of most important registers to read is 0x21 (REG_MOTOR_TORQUE_GAUGE_VALUE). This provides the value if the intertal torque gauge. Keep in mind that this value is already differenciated (-> if you keep constant pressure on the pedal it will go back to 0).
 In the orignal system this value is also read every 50ms.
+
+All registers are documented in CAN-Registers.h
