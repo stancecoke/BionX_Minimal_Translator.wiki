@@ -7,7 +7,9 @@ You can use any "no-name" Battery pack. You can use any Kunteng Display like KT-
 
 The schematic can be found in the [KiCAD-Folder](https://github.com/stancecoke/BionX_Minimal_Translator/blob/master/KiCAD/BMT.pdf)  
 
-![PCB](https://www.pedelecforum.de/forum/index.php?attachments/1605775269523-png.353014/)
+![PCB](https://www.pedelecforum.de/forum/index.php?attachments/1605775269523-png.353014/)  
+
+![PCB 3D](https://www.pedelecforum.de/forum/index.php?attachments/1602330426249-png.345508/)
 
 [BOM at reichelt.de](https://www.reichelt.de/my/1772804).
 
