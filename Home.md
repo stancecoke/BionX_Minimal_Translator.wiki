@@ -9,7 +9,9 @@ The schematic can be found in the [KiCAD-Folder](https://github.com/stancecoke/B
 
 ![PCB](https://www.pedelecforum.de/forum/index.php?attachments/1605775269523-png.353014/)  
 
-![PCB 3D](https://www.pedelecforum.de/forum/index.php?attachments/1602330426249-png.345508/)
+![PCB 3D](https://www.pedelecforum.de/forum/index.php?attachments/1602330426249-png.345508/)  
+
+![Pinout BMT](https://endless-sphere.com/forums/download/file.php?id=298583)
 
 [BOM at reichelt.de](https://www.reichelt.de/my/1772804).
 
