@@ -5,8 +5,11 @@ This project makes it possible to run a BionX Motor without further BionX compon
 
 You can use any "no-name" Battery pack. You can use any Kunteng Display like KT-LCD3, KT-LCD5, see link in readme.
 
-The schematic can be found in the [KiCAD-Folder](https://github.com/stancecoke/BionX_Minimal_Translator/blob/master/KiCAD/BMT.pdf)
+The schematic can be found in the [KiCAD-Folder](https://github.com/stancecoke/BionX_Minimal_Translator/blob/master/KiCAD/BMT.pdf)  
+
 ![PCB](https://www.pedelecforum.de/forum/index.php?attachments/1605775269523-png.353014/)
+
+[BOM at reichelt.de](https://www.reichelt.de/my/1772804).
 
 **How to activate permanent regen (like negative levels in the original console):**  
 Switch to the assistlevel "0", touch the brake lever, the brake symbol in the KT-Display is shown permanantly, switch to the wanted regen level.  
