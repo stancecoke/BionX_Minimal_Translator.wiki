@@ -7,11 +7,11 @@ You can use any "no-name" Battery pack. You can use any Kunteng Display like KT-
 
 The schematic can be found in the [KiCAD-Folder](https://github.com/stancecoke/BionX_Minimal_Translator/blob/master/KiCAD/BMT.pdf)  
 
-[Download an install the STM32 Workbench](https://www.ac6-tools.com/downloads/SW4STM32/install_sw4stm32_win_64bits-v2.9.exe)  
+[Download and install the STM32 Workbench](https://www.ac6-tools.com/downloads/SW4STM32/install_sw4stm32_win_64bits-v2.9.exe)  
 Open the Workbench, import the repo by file --> import --> git --> Projects from git --> clone URL. Copy the address 'https://github.com/stancecoke/BionX_Minimal_Translator' to the dialog window and choose an empty folder.  
 Press the "run" button to start compiling and flashing.
 
-You'll need a [STM32 "Bluepill" bloard and a ST-LinkV2 Programmer](https://de.aliexpress.com/item/1005001315138119.html)   
+You'll need a [STM32 "Bluepill" board and a ST-LinkV2 Programmer](https://de.aliexpress.com/item/1005001315138119.html)   
 
 Connect it to the bluepill board by the jumper wires  
 GND-->GND  
