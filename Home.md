@@ -11,7 +11,7 @@ The schematic can be found in the [KiCAD-Folder](https://github.com/stancecoke/B
 Open the Workbench, import the repo by file --> import --> git --> Projects from git --> clone URL. Copy the address 'https://github.com/stancecoke/BionX_Minimal_Translator' to the dialog window and choose an empty folder.  
 Press the "run" button to start compiling and flashing.
 
-You'll need a [STM32 "Bluepill" bloard and a ST-LinkV2 Programmer]https://de.aliexpress.com/item/1005001315138119.html)   
+You'll need a [STM32 "Bluepill" bloard and a ST-LinkV2 Programmer](https://de.aliexpress.com/item/1005001315138119.html)   
 
 Connect it to the bluepill board by the jumper wires  
 GND-->GND  
