@@ -13,7 +13,7 @@ Press the "run" button to start compiling and flashing.
 
 You'll need a [STM32 "Bluepill" board and a ST-LinkV2 Programmer](https://de.aliexpress.com/item/1005001315138119.html)   
 
-Connect it to the bluepill board by the jumper wires  
+Connect them by the jumper wires  
 GND-->GND  
 3.3V-->3.3V  
 SWDIO-->SWDIO  
