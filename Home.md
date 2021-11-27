@@ -14,12 +14,10 @@ Press the "run" button to start compiling and flashing.
 For flashing, you'll need a [ST-LinkV2 Programmer](http://www.ebay.de/itm/ST-Link-V2-Link-fur-STM8-STM32-komp-USB-Programmer-Debugger-mit-SWIM-SWD-JTAG/172332741554?hash=item281fd4f3b2:g:5cQAAOSwFdtXz1gX)   
 
 Connect it to the bluepill board by jumper wires 
-GND-->GND 
-3.3V-->3.3V 
-SWDIO-->SWDIO 
-SWCLK-->SWCLK  
-
-
+GND-->GND  
+3.3V-->3.3V  
+SWDIO-->SWDIO  
+SWCLK-->SWCLK   
 
 
 ![PCB](https://www.pedelecforum.de/forum/index.php?attachments/1605775269523-png.353014/)  
